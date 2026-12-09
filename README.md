@@ -6,7 +6,7 @@
 ![ARKit](https://img.shields.io/badge/ARKit-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![License](https://img.shields.io/github/license/DalPra0/Kuruxu?style=for-the-badge)
 
-Brazilian indigenous astronomy in augmented reality. You print a set of star cards, point the camera at them and watch the Tupi-Guarani constellations form in AR, together with the legends behind them. Built by a team of three and published on the App Store (under another person's developer account).
+Brazilian indigenous astronomy in augmented reality. You print a set of star cards, point the camera at them and watch the Tupi-Guarani constellations form in AR, together with the legends behind them. Built by a team of five and published on the App Store (under another person's developer account).
 
 <p>
   <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/01/48/e4014823-941c-36c9-8da0-2e4edcfbb4e7/tela_25.jpg/300x650bb.jpg" width="200" alt="Home"/>
